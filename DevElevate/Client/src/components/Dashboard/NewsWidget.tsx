@@ -116,7 +116,7 @@ const NewsWidget: React.FC = () => {
             >
               {item.image_url && (
                 <img
-                  src={item.image_url || "https://via.placeholder.com/300x200?text=No+Image"}
+                  src={item.image_url || "https://placeholder.photo/300x200?text=No+Image"}
                   alt="thumbnail"
                   className={`${viewMode === "card"
                     ? "w-full h-28 object-cover"

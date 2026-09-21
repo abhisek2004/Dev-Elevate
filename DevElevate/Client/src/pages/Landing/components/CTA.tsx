@@ -259,7 +259,7 @@ const CommunityAndCTA = () => {
                       className="object-contain w-auto h-16 max-w-full transition-opacity duration-300 opacity-80 hover:opacity-100"
                       loading="lazy"
                       onError={(e) => {
-                        e.currentTarget.src = `https://via.placeholder.com/180x60/1a1a1a/ffffff?text=${partner.name}`;
+                        e.currentTarget.src = `https://placeholder.photo/180x60/1a1a1a/ffffff?text=${partner.name}`;
                       }}
                     />
                   </div>
