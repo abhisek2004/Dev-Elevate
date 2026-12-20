@@ -4,15 +4,6 @@
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
-<div align="center">
-  <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/852c043e-216f-49c9-8057-99e5edd8283a" /><br><br>
-  <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/49cb72f9-ff2c-43ef-9c59-c3d55ba12a15" />
-  <p align="center">
-  <b>This project is now OFFICIALLY accepted for: ❄ Code Social ❄ </b> <br><br>
-  <b>❄ Cognise. Connect. Cultivate. Code Social. ❄ 🚀💃🎉💻 </b>  
-</p>
-</div>
-
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
 <p align="center">
@@ -888,13 +879,13 @@ Includes:
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
-<h1 align="center">🌐 Currently Project Admin & Mentor for <a href="https://github.com/abhisek2004/Dev-Elevate" target="_blank">DevElevate</a> under Winter of Code Social ❄ — Let’s Get Started!</h1>
+<!-- <h1 align="center">🌐 Currently Project Admin & Mentor for <a href="https://github.com/abhisek2004/Dev-Elevate" target="_blank">DevElevate</a> under Winter of Code Social ❄ — Let’s Get Started!</h1> -->
 
-<div align="center">
+<!-- <div align="center">
   <img src="https://github.com/user-attachments/assets/e65b8a7c-08a6-4162-9e24-f4c08977d6fa" width="100px" height="100px" /></a>
-</div>
+</div> -->
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+<!-- <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%"> -->
 
 <h1 align="center">🌐 Previously Accepted Open Source Programs & Project Mentors</h1>
 <details>
